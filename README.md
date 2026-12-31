@@ -1,4 +1,6 @@
 # ИИ-ИДЕИ MCP & REST API Gateway (`ai-idei-hub`) — 152-ФЗ ПД-Щит и точные расчёты РФ на Decimal
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-dpa120676-hue-ai-idei-mcp-hub-84ef70aa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-dpa120676-hue-ai-idei-mcp-hub-84ef70aa)
+
 
 > **EN Summary:** Public client configuration & documentation kit for **AI-IDEI Hub** ([https://ai-idei.ru/mcp/](https://ai-idei.ru/mcp/?utm_source=github&utm_medium=referral&utm_campaign=b2d_mcp_dir)) — a Russia-hosted **Model Context Protocol (MCP)** & **REST API** gateway providing reversible in-memory PII redaction (`152-FZ`) prior to external LLM calls and deterministic `Python Decimal` calculators for 2026 Russian VAT (`22% / 7% / 5%`), `115-FZ` bank compliance, Civil Code penalties (`Art. 330 / 395`), `44-FZ` public procurement, logistics volumetric weight, and `.xlsx` construction BOQ (`KS-2`) verification.
 
