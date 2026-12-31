@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ai-idei-hub": {
+      "url": "https://agent-api-hub.m.ai-idei.ru/mcp/v1",
+      "headers": {
+        "Authorization": "Bearer YOUR_AI_IDEI_API_KEY"
+      }
+    }
+  }
+}
